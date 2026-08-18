@@ -1,0 +1,62 @@
+[
+  {
+    "id": "adm-001",
+    "category": "admissions",
+    "question": "What documents do I need for admission?",
+    "answer": "You'll typically need your previous mark sheets/transcripts, a government ID, passport-size photos, transfer/migration certificate (if applicable), and the completed application form. Check your specific program page for any extra requirements."
+  },
+  {
+    "id": "adm-002",
+    "category": "admissions",
+    "question": "What is the application deadline?",
+    "answer": "General admission deadlines are usually announced on the college admissions page each academic year. Late applications may be accepted with a late fee until seats are filled. Contact the admissions office for this year's exact date."
+  },
+  {
+    "id": "fee-001",
+    "category": "fees",
+    "question": "How do I pay my tuition fees?",
+    "answer": "Fees can be paid online through the student portal using net banking, UPI, or card, or in person at the accounts office. You can also split payment into installments if you apply for the installment plan before the term deadline."
+  },
+  {
+    "id": "fee-002",
+    "category": "fees",
+    "question": "What happens if I miss a fee payment deadline?",
+    "answer": "A late fee is usually charged after the due date, and repeated non-payment can lead to a hold on your registration or exam results. If you're facing a genuine difficulty, reach out to the accounts office early to discuss options."
+  },
+  {
+    "id": "course-001",
+    "category": "courses",
+    "question": "How do I register for courses?",
+    "answer": "Course registration happens through the student portal during the registration window each semester. Pick your electives, check for prerequisite and timing clashes, and confirm with your academic advisor before the window closes."
+  },
+  {
+    "id": "course-002",
+    "category": "courses",
+    "question": "Can I change my major?",
+    "answer": "Yes, most programs allow a major change within the first two years, subject to meeting the new department's eligibility criteria and seat availability. Talk to your academic advisor and submit the change-of-major form through the registrar's office."
+  },
+  {
+    "id": "acad-001",
+    "category": "academics",
+    "question": "What do I do if I'm falling behind in a course?",
+    "answer": "Reach out to your professor or TA as early as possible, they'd rather help early than at the end. Most colleges also offer tutoring centers, study groups, and academic advising for building a catch-up plan."
+  },
+  {
+    "id": "acad-002",
+    "category": "academics",
+    "question": "How does academic probation work?",
+    "answer": "Academic probation is usually triggered when your GPA falls below a set threshold for a term. It's a warning stage with support resources attached, not a punishment, your advisor will outline a plan and timeline to get back in good standing."
+  },
+  {
+    "id": "life-001",
+    "category": "campus_life",
+    "question": "How do I book campus housing?",
+    "answer": "Housing applications open before each term through the student portal's housing tab. Rooms are usually allotted by preference and availability, apply early if you have a specific hostel or roommate preference."
+  },
+  {
+    "id": "life-002",
+    "category": "campus_life",
+    "question": "Where can I find student clubs and societies?",
+    "answer": "The student activities office keeps a directory of all active clubs, from academic societies to sports and hobby groups. Orientation week usually has a clubs fair where you can sign up in person."
+  }
+]
